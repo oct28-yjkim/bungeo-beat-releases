@@ -53,6 +53,7 @@ h1{margin:clamp(17px,1.8vw,33px) 0 clamp(20px,1.9vw,32px);width:max-content;line
 .watch{--base:#24203cec;--line:#f8e3cf;--down:#514567;color:var(--cream)}
 .button svg{width:24px;flex-shrink:0}
 .watch svg{color:var(--gold)}
+.short{display:none}
 .button small{display:block;font-size:13px;line-height:1.35;margin-top:2px}
 .watch small{color:#dbd6ed}
 .spec{font-size:14px;display:flex;align-items:center;gap:12px;margin:27px 0 0 3px;color:#eee6eb}
@@ -60,9 +61,9 @@ h1{margin:clamp(17px,1.8vw,33px) 0 clamp(20px,1.9vw,32px);width:max-content;line
 .track{position:relative;height:80px;background:repeating-linear-gradient(90deg,#211d38 0 calc(12.5% - 3px),#332948 calc(12.5% - 3px) 12.5%);border-top:4px solid #ffbd6a;border-bottom:4px solid #d3714c;box-shadow:0 -5px #381d37,0 4px #100e25;isolation:isolate;overflow:hidden}
 .track:before{content:"";height:3px;position:absolute;top:calc(50% - 1px);width:100%;background:repeating-linear-gradient(90deg,#524562 0 11px,transparent 11px 23px)}
 .strip{position:absolute;inset:0;display:flex;align-items:center}
-.fish{width:69px;height:46px;position:absolute;transform:translateX(-50%);filter:drop-shadow(0 3px 0 #130f27)}
+.fish{width:min(5.3vw,69px);aspect-ratio:3/2;position:absolute;transform:translateX(-50%);filter:drop-shadow(0 3px 0 #130f27)}
 .fish svg{height:100%;width:100%}
-.fish b{position:absolute;inset:0;display:grid;place-items:center;color:#171530;font:22px/1 var(--pixel);padding:0 0 4px 6px}
+.fish b{position:absolute;inset:0;display:grid;place-items:center;color:#171530;font:min(1.7vw,22px)/1 var(--pixel);padding:0 0 4px 6px}
 .ring{position:absolute;left:18.75%;top:50%;width:62px;height:62px;transform:translate(-50%,-50%);border-radius:50%;border:4px solid var(--gold);background:#40304b;box-shadow:0 0 0 4px #13122c,0 0 0 6px #df8148,inset 0 0 0 4px #453251,inset 0 0 0 6px #ffdda5;z-index:-1;animation:pulse 1s steps(4) infinite}
 @keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.09)}}
 .game,.dl{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(44px,6vw,104px);align-items:start}
@@ -135,8 +136,8 @@ footer a:not(.brand){font-size:14px}
  .wrap:not(.bar){max-width:650px}
  .track{height:68px}
  .ring{width:46px;height:46px}
- .fish{width:52px;height:35px}
- .fish b{font-size:17px}
+ .fish{width:5.2vw}
+ .fish b{font-size:1.7vw;padding:0 0 2px 4px}
  dt span{display:inline}
  .dl{gap:32px}
  .offer{justify-self:start}
@@ -161,6 +162,9 @@ footer a:not(.brand){font-size:14px}
  .english{font-size:14px;max-width:315px}
  .button{min-height:61px;padding:7px 10px;font-size:15px;gap:8px}
  .button small{font-size:11px}
+ .full{display:none}.short{display:inline}
+ .ctas .button{flex:1 1 auto;padding:8px;white-space:nowrap}
+ .fish{width:10vw;max-width:54px}.fish b{font-size:min(3.3vw,18px)}
  .button svg{width:19px}
  .ctas{margin-top:24px;gap:15px}
  .spec{font-size:12px;margin-top:23px;gap:9px}
