@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>붕어비트 · Bungeo Beat — 겨울 야시장 리듬 게임 / A two-key rhythm game</title>
+  <meta name="description" content="고양이 사장님과 첫눈 오는 밤에 붕어빵을 구워요. 무료 Windows 데모를 다운로드하세요. Bake to the beat with a cat at a snowy Seoul market. Get the free Windows demo.">
+  <meta name="theme-color" content="#15142c">
+  <meta property="og:title" content="붕어비트 · Bungeo Beat">
+  <meta property="og:description" content="팥은 F, 슈크림은 J. 첫눈 내리는 야시장에서 만나요. Bake pastries to the beat. Windows x64 demo.">
+  <meta property="og:image" content="https://oct28-yjkim.github.io/bungeo-beat-releases/media/gameplay.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="media/fish.svg">
+  <link rel="preload" href="media/Galmuri11-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="media/stall.png" as="image">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="brand" aria-label="붕어비트 처음으로 / Bungeo Beat home">
+      <img width="51" height="37" src="media/fish.svg" alt=""><span>BUNGEO <b>BEAT</b></span>
+    </a>
+    <nav aria-label="메뉴 / Menu">
+      <a href="#play">플레이 영상 <span lang="en">Gameplay</span></a>
+      <a href="#controls">조작법 <span lang="en">Controls</span></a>
+      <a class="navdl" href="#download">다운로드 <span lang="en">Download</span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8 1h2v8h2V7h3v2h-2v2h-2v2H7v-2H5V9H3V7h3v2h2zM1 13h2v2h12v-2h2v4H1z"/></svg></a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="scene" aria-hidden="true"><div id="snow"></div></div>
+    <div class="wrap"><div class="lead">
+      <div class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>2키 리듬 게임 <span class="dot">·</span> <span lang="en">2-KEY RHYTHM GAME</span></div>
+      <h1 id="title"><span class="ko" data-text="붕어비트">붕어비트</span><span class="en" lang="en"><i class="spark"></i>BUNGEO BEAT<i class="spark"></i></span></h1>
+      <p class="tagline">첫눈 내리는 서울 야시장, 고양이 사장님과<br>박자에 맞춰 붕어빵을 구워요!</p>
+      <p class="english" lang="en">Bake fish-shaped pastries to the beat with a cat<br class="wide"> at a snowy night market in Seoul.</p>
+      <div class="ctas">
+        <a class="button gold" href="downloads/BungeoBeat-v0.1.0-Windows-x64.zip" download>
+          <svg class="win" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1.3v8.4H1zm11-1.6L23 1v10.1H12zM1 13h9v8.4L1 20zm11 0h11v10l-11-1.5z"/></svg>
+          <span>무료 다운로드<small lang="en">Download for Windows</small></span>
+        </a>
+        <a class="button watch" href="#play" id="watch"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h3v2h3v2h3v2h3v4h-3v2h-3v2H7v2H4z"/></svg><span>플레이 영상<small lang="en">Watch gameplay</small></span></a>
+      </div>
+      <div class="spec">Windows x64 <span>◆</span> v0.1.0 <span>◆</span> ZIP 41.7 MiB</div>
+    </div></div>
+  </section>
+  <div class="track" aria-hidden="true">
+    <div class="strip" id="strip"></div><div class="ring"></div>
+  </div>
+  <section class="wrap game" id="play" aria-labelledby="trackname">
+    <div class="film">
+      <div class="chapter"><span>01</span> 플레이 영상 <b lang="en">GAMEPLAY</b></div>
+      <h2 id="trackname">첫눈 야시장 <span lang="en">First Snow</span></h2>
+      <div class="player">
+        <video id="movie" controls playsinline preload="none" poster="media/gameplay.png" width="1152" height="648" aria-label="퇴근길 난이도 자동 플레이 영상 / Automated Rush gameplay">
+          <source src="media/first-snow.mp4" type="video/mp4">
+          <a href="media/first-snow.mp4">영상 열기 / Open video</a>
+        </video>
+      </div>
+      <div class="caption"><span>퇴근길 자동 플레이 <span lang="en">Rush autoplay</span></span><span>120 BPM</span></div>
+    </div>
+    <div class="guide" id="controls">
+      <div class="chapter"><span>02</span> 조작법 <b lang="en">CONTROLS</b></div>
+      <h2>두 키로 굽기 <span lang="en">How to play</span></h2>
+      <div class="keys">
+        <div><kbd>F</kbd><p>팥 <small lang="en">Red bean</small></p></div>
+        <div><kbd>J</kbd><p>슈크림 <small lang="en">Custard</small></p></div>
+      </div>
+      <p>붕어빵이 금색 원에 들어오면 해당 키를 누르세요. <strong>4번 연속</strong> 맞히면 한 봉지가 팔리고 500점을 더 받아요.</p>
+      <p lang="en">Tap the matching key as the pastry reaches the gold ring. <strong>Four hits in a row</strong> sell a bag and earn 500 extra points.</p>
+      <dl>
+        <div><dt>난이도 <span lang="en">Difficulty</span></dt><dd>← →</dd></div>
+        <div><dt>시작 <span lang="en">Start</span></dt><dd>Space</dd></div>
+        <div><dt>일시정지 <span lang="en">Pause</span></dt><dd>P</dd></div>
+        <div><dt>다시 시작 <span lang="en">Retry</span></dt><dd>R</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section id="download" aria-labelledby="dlname">
+    <div class="wrap dl">
+      <div class="copy">
+        <div class="chapter"><span>03</span> 다운로드 <b lang="en">DOWNLOAD</b></div>
+        <h2 id="dlname">오늘의 첫 장사 <span lang="en">Open your stall</span></h2>
+        <p>ZIP을 풀고 <strong>BungeoBeat.exe</strong>를 실행하세요. 처음엔 산책길(69개), 익숙해지면 퇴근길(105개)에 도전해 보세요.</p>
+        <p lang="en">Unzip the game and run <strong>BungeoBeat.exe</strong>. Start with Cozy (69 notes), then try Rush (105 notes). No installation needed.</p>
+      </div>
+      <div class="offer">
+        <a class="button gold" href="downloads/BungeoBeat-v0.1.0-Windows-x64.zip" download>
+          <svg class="win" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 1h4v8h2V7h3v3h-2v2h-2v2H7v-2H5v-2H3V7h3v2h2zM1 14h3v2h12v-2h3v5H1z"/></svg>
+          <span>Windows 데모 받기<small lang="en">Download the Windows demo</small></span>
+        </a>
+        <div class="spec">x64 <span>◆</span> v0.1.0 <span>◆</span> ZIP 41.7 MiB</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <details>
+        <summary>파일 정보와 실행 안내 <span lang="en">File details &amp; setup</span></summary>
+        <p>디지털 서명이 없는 Windows 테스트 버전입니다. 인터넷 연결 없이 플레이할 수 있습니다. 소리와 입력이 어긋나면 <kbd>−</kbd> 또는 <kbd>+</kbd>로 5ms씩 조절하고, <kbd>0</kbd>으로 초기화하세요.</p>
+        <p lang="en">This unsigned Windows demo works offline. Use <kbd>−</kbd> or <kbd>+</kbd> to adjust timing in 5 ms steps. Press <kbd>0</kbd> to reset it.</p>
+        <p>배경, 음악, 효과음은 제작 단계에서 생성형 AI를 사용했습니다.</p>
+        <p lang="en">The background, music, and sound effects were created with generative AI during development.</p>
+        <p>ZIP 파일 검증값 / ZIP checksum (SHA-256)</p>
+        <code>9a9c3a5eadea031c1bcdaa6f37614bfdabaf45cc7829770e92fb4b5a73f3f8b1</code>
+      </details>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="#top" class="brand"><img src="media/fish.svg" width="38" height="26" alt="">BUNGEO BEAT</a>
+  <a href="media/Galmuri-LICENSE.txt">갈무리 글꼴 <span lang="en">Font license</span></a>
+  <a href="#top">맨 위로 <span lang="en">Back to top</span> ↑</a>
+</footer>
+</body>
+</html>
