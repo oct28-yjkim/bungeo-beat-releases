@@ -7,17 +7,11 @@ for (let i = 0; i < 42; i++) {
 
 const strip = document.getElementById("strip")
 const pattern = ["J","D","F",null,"SP","J",null,"K","D",null,"F","SP",null,"J","K",null]
-const colors = {
-  D: ["#bb95ff","#e7d0ff","#7654ab"],
-  F: ["#ff706d","#ffbf98","#c94259"],
-  SP: ["#ffcb55","#ffeda6","#db8737"],
-  J: ["#59e3e2","#abfff6","#2a96b4"],
-  K: ["#9de781","#cffff1","#55a040"]
-}
+const classic = ["#d78a48","#ffbd6b","#974622"]
 pattern.forEach((key,i) => {
   if (!key) return
   const fish = document.createElement("span")
-  const [body, light, shadow] = colors[key]
+  const [body, light, shadow] = classic
   fish.className = "fish"
   fish.style.left = (100*i/16) + "%"
   fish.innerHTML = `<svg viewBox="0 0 30 20" shape-rendering="crispEdges">
@@ -79,7 +73,7 @@ for (const link of songs) {
 }
 function highlightSong() {
   const t = movie.currentTime
-  const active = t >= 106.23 ? null : songs.filter(link => Number(link.dataset.at) <= t).pop()
+  const active = t >= 112.27 ? null : songs.filter(link => Number(link.dataset.at) <= t).pop()
   for (const link of songs) {
     if (link === active) link.setAttribute("aria-current","time")
     else link.removeAttribute("aria-current")

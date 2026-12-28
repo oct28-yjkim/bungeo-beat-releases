@@ -115,6 +115,7 @@ h2 span{white-space:nowrap;color:var(--muted);font-size:.64em;margin-left:.35em}
 video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
 .caption{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:20px;font-size:14px}
 .caption span[lang]{margin-left:4px}
+.skin-info{margin-top:16px}
 .guide>p,.copy>p,details p{font:500 17px/1.68 system-ui,sans-serif}
 .guide>p[lang],.copy>p[lang],details p[lang]{font-size:16px;color:var(--muted);margin-top:5px}
 dl{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
